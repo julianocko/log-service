@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="pt"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>ServiceOwnerNameVO.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">logs-service</a> &gt; <a href="index.source.html" class="el_package">com.mentesatuantes.domain.vo</a> &gt; <span class="el_source">ServiceOwnerNameVO.java</span></div><h1>ServiceOwnerNameVO.java</h1><pre class="source lang-java linenums">package com.mentesatuantes.domain.vo;
+
+import com.mentesatuantes.domain.exception.LogIllegalArgumentException;
+import com.mentesatuantes.domain.message.ErrorMessage;
+import lombok.Getter;
+import lombok.RequiredArgsConstructor;
+import lombok.extern.slf4j.Slf4j;
+
+/**
+ * Value Object representing the name of a service owner.
+ *
+ * @author Juliano Cezar Carnieletto
+ */
+<span class="fc" id="L14">@Slf4j</span>
+@Getter
+@RequiredArgsConstructor
+public class ServiceOwnerNameVO extends NameVO {
+
+    private final String name;
+
+    public static ServiceOwnerNameVO of(String name) throws LogIllegalArgumentException {
+<span class="fc bfc" id="L22" title="All 2 branches covered.">        if (name == null) {</span>
+<span class="fc" id="L23">            throw new LogIllegalArgumentException(NameVO.class.getName(),</span>
+<span class="fc" id="L24">                    ErrorMessage.SERVICE_OWNER_VO_NAME_NULL.getCode(),</span>
+<span class="fc" id="L25">                    ErrorMessage.SERVICE_OWNER_VO_NAME_NULL.getMessage(),</span>
+<span class="fc" id="L26">                    ErrorMessage.SERVICE_OWNER_VO_NAME_NULL.getDetailMessage());</span>
+        }
+<span class="fc" id="L28">        return new ServiceOwnerNameVO(uppercaseName(name));</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.14.202510111229</span></div></body></html>

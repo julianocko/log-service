@@ -1,0 +1,16 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+logs-service,com.mentesatuantes.domain.exception.handler,CustomExceptionHandler,0,108,0,0,0,24,0,6,0,6
+logs-service,com.mentesatuantes.domain.vo,NameVO,0,20,0,2,0,5,0,3,0,2
+logs-service,com.mentesatuantes.domain.vo,ServiceOwnerNameVO,0,24,0,2,0,7,0,3,0,2
+logs-service,com.mentesatuantes.domain.vo,DomainTypeNameVO,0,24,0,2,0,7,0,3,0,2
+logs-service,com.mentesatuantes.domain.enums,LogTypes,0,39,0,0,0,7,0,1,0,1
+logs-service,com.mentesatuantes.domain.entity,ServiceOwner,0,22,0,4,0,4,0,4,0,2
+logs-service,com.mentesatuantes.domain.entity,Log,0,22,0,4,0,4,0,4,0,2
+logs-service,com.mentesatuantes.domain.entity,DomainType,0,22,0,4,0,4,0,4,0,2
+logs-service,com.mentesatuantes.domain.exception.model,ExceptionResponse,0,9,0,0,0,1,0,1,0,1
+logs-service,com.mentesatuantes.domain.exception.model,ExceptionMessage,0,12,0,0,0,1,0,1,0,1
+logs-service,com.mentesatuantes,Application,0,8,0,0,0,3,0,2,0,2
+logs-service,com.mentesatuantes.domain.exception,LogException,0,22,0,0,0,8,0,2,0,2
+logs-service,com.mentesatuantes.domain.exception,LogIllegalArgumentException,0,8,0,0,0,2,0,1,0,1
+logs-service,com.mentesatuantes.domain.message,ErrorMessage,0,30,0,0,0,4,0,1,0,1
+logs-service,com.mentesatuantes.domain.message,LogMessage,0,73,0,0,0,11,0,1,0,1

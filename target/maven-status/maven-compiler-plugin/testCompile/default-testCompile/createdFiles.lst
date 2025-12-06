@@ -1,0 +1,12 @@
+com/mentesatuantes/ApplicationMainTest.class
+com/mentesatuantes/domain/exception/model/ExceptionResponseTest.class
+com/mentesatuantes/domain/entity/ServiceOwnerTest.class
+com/mentesatuantes/domain/vo/NameVOTest.class
+com/mentesatuantes/domain/vo/DomainTypeNameVOTest.class
+com/mentesatuantes/domain/vo/ServiceOwnerNameVOTest.class
+com/mentesatuantes/ApplicationTests.class
+com/mentesatuantes/domain/entity/LogTest.class
+com/mentesatuantes/domain/exception/model/ExceptionMessageTest.class
+com/mentesatuantes/domain/entity/DomainTypeTest.class
+com/mentesatuantes/ApplicationTest.class
+com/mentesatuantes/domain/exception/handler/CustomExceptionHandlerTest.class
