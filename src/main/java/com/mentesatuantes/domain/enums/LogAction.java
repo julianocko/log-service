@@ -5,12 +5,10 @@ package com.mentesatuantes.domain.enums;
  *
  * @author Juliano Cezar Carnieletto
  */
-public enum LogTypes {
+public enum LogAction {
     CREATE,
-    CREATE_ERROR,
+    GET,
     UPDATE,
-    UPDATE_ERROR,
-    DELETE,
-    DELETE_ERROR;
+    DELETE;
 
 }
