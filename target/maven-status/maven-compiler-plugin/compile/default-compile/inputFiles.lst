@@ -1,8 +1,9 @@
 /home/juliano/Pessoal/repository/logs-service/src/main/java/com/mentesatuantes/Application.java
 /home/juliano/Pessoal/repository/logs-service/src/main/java/com/mentesatuantes/domain/entity/DomainType.java
 /home/juliano/Pessoal/repository/logs-service/src/main/java/com/mentesatuantes/domain/entity/Log.java
+/home/juliano/Pessoal/repository/logs-service/src/main/java/com/mentesatuantes/domain/entity/LogError.java
 /home/juliano/Pessoal/repository/logs-service/src/main/java/com/mentesatuantes/domain/entity/ServiceOwner.java
-/home/juliano/Pessoal/repository/logs-service/src/main/java/com/mentesatuantes/domain/enums/LogTypes.java
+/home/juliano/Pessoal/repository/logs-service/src/main/java/com/mentesatuantes/domain/enums/LogAction.java
 /home/juliano/Pessoal/repository/logs-service/src/main/java/com/mentesatuantes/domain/exception/LogException.java
 /home/juliano/Pessoal/repository/logs-service/src/main/java/com/mentesatuantes/domain/exception/LogIllegalArgumentException.java
 /home/juliano/Pessoal/repository/logs-service/src/main/java/com/mentesatuantes/domain/exception/handler/CustomExceptionHandler.java

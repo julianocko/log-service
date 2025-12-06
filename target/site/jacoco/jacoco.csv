@@ -3,7 +3,7 @@ logs-service,com.mentesatuantes.domain.exception.handler,CustomExceptionHandler,
 logs-service,com.mentesatuantes.domain.vo,NameVO,0,20,0,2,0,5,0,3,0,2
 logs-service,com.mentesatuantes.domain.vo,ServiceOwnerNameVO,0,24,0,2,0,7,0,3,0,2
 logs-service,com.mentesatuantes.domain.vo,DomainTypeNameVO,0,24,0,2,0,7,0,3,0,2
-logs-service,com.mentesatuantes.domain.enums,LogTypes,0,39,0,0,0,7,0,1,0,1
+logs-service,com.mentesatuantes.domain.enums,LogAction,0,27,0,0,0,5,0,1,0,1
 logs-service,com.mentesatuantes.domain.entity,ServiceOwner,0,22,0,4,0,4,0,4,0,2
 logs-service,com.mentesatuantes.domain.entity,Log,0,22,0,4,0,4,0,4,0,2
 logs-service,com.mentesatuantes.domain.entity,DomainType,0,22,0,4,0,4,0,4,0,2

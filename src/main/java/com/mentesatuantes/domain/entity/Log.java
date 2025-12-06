@@ -1,7 +1,7 @@
 package com.mentesatuantes.domain.entity;
 
 
-import com.mentesatuantes.domain.enums.LogTypes;
+import com.mentesatuantes.domain.enums.LogAction;
 import lombok.*;
 
 import java.time.LocalDateTime;
@@ -10,23 +10,18 @@ import java.util.UUID;
 
 @Builder
 @Getter @Setter
+@NoArgsConstructor
 @AllArgsConstructor
 public class Log {
 
     private UUID id;
+    private LogAction action;
     private UUID transactionId;
     private UUID domainId;
     private UUID userId;
     private ServiceOwner serviceOwner;
     private DomainType domainType;
-    private LogTypes type;
-    private String oldDomain;
-    private String newDomain;
     private String description;
-    private String exception;
-    private String errorCode;
-    private String errorMessage;
-    private String errorDetails;
     private LocalDateTime createdAt;
 
     @Override
