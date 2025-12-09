@@ -3,6 +3,7 @@ package com.mentesatuantes.domain.entity;
 import com.mentesatuantes.domain.vo.ServiceOwnerNameVO;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
+import lombok.Getter;
 
 import java.time.LocalDateTime;
 import java.util.Objects;
@@ -13,6 +14,7 @@ import java.util.UUID;
  *
  * @author Juliano Cezar Carnieletto
  */
+@Getter
 @Builder
 @AllArgsConstructor
 public class ServiceOwner {
