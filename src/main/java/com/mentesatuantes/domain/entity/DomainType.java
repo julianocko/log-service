@@ -3,6 +3,7 @@ package com.mentesatuantes.domain.entity;
 import com.mentesatuantes.domain.vo.DomainTypeNameVO;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
+import lombok.Getter;
 
 import java.util.Objects;
 import java.util.UUID;
@@ -12,6 +13,7 @@ import java.util.UUID;
  *
  * @author Juliano Cezar Carnieletto
  */
+@Getter
 @Builder
 @AllArgsConstructor
 public class DomainType {

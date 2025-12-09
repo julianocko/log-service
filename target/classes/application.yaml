@@ -1,3 +1,37 @@
+server:
+  port: ${PORT:9191}
 spring:
   application:
     name: logs-service
+  profiles:
+    active: ${PROFILE:dev}
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/logservicedb
+    username: ${DB_USER:postgres}
+    password: ${DB_PASS:postgres}
+    flyway:
+      enabled: true
+      validate-on-migrate: true
+      hikari:
+        pool-name: reports-pool
+        maximum-pool-size: 10
+        connection-timeout: 30000
+  kafka:
+    producer:
+      bootstrap-servers: ${BOOTSTRAP_SERVERS:localhost:29092}
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.apache.kafka.common.serialization.StringSerializer
+    consumer:
+      bootstrap-servers: ${BOOTSTRAP_SERVERS:localhost:29092}
+      auto-offset-reset: earliest
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      enable-auto-commit: false
+      max-poll-records: 1
+      group-id: ${LOG_CREATION:log-creation-group}
+    listener:
+      missing-topics-fatal: false
+      ack-mode: manual
+      concurrency: ${CONCURRENCY:1}
+    topics:
+      log-creation: ${LOG_CREATION:log-creation}
